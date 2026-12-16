@@ -1,0 +1,32 @@
+# ===== Quartz 原本的設定（保留不動） =====
+.DS_Store
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
+.replit
+replit.nix
+.quartz/
+quartz/cli/tui/dist/
+.turbo/
+
+# ===== 部落格自己的設定 =====
+# 閉架清單：這些不交出去
+raw/
+wiki/
+
+# 個人作業 PDF 與 Claude 輸出
+*.pdf
+Claude outputs/
+
+# 系統與工具產生的檔案
+.obsidian/workspace*.json
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 個人學習紀錄（請 AI 做事的筆記與截圖）
+study-log/
