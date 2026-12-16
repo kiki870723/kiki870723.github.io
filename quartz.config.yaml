@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: zh-TW
-  baseUrl: tj6hjp6fm.github.io
+  baseUrl: kiki870723.github.io
   ignorePatterns:
     - private
     - templates
