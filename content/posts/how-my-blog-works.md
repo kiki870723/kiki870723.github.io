@@ -3,7 +3,7 @@ title: 我的學習部落格會怎麼運作
 date: 2026-12-16
 tags: [課程, 筆記]
 description: 這個部落格怎麼從自己電腦上的筆記，一路存檔、上傳，自動變成網站。
-draft: true
+draft: false
 ---
 
 這是第二天上課
