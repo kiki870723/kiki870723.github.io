@@ -1,3 +1,49 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// 「書頁」風格：暖米色紙感、宋體標題、磚紅點綴；顏色在 quartz.config.yaml 的 theme.colors
+
+// 繁中閱讀：行距寬一點、字距一點點
+body {
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+}
+article p,
+article li {
+  font-size: 1.05rem;
+}
+
+// 標題用宋體
+.page-title,
+h1,
+h2,
+h3 {
+  font-family: var(--headerFont);
+  font-weight: 700;
+}
+.page-title {
+  font-size: 1.55rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+article h2 {
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+// 內部連結：細底線取代色塊
+a.internal {
+  background: none;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--secondary) 35%, transparent);
+  text-underline-offset: 4px;
+}
+a.internal.tag-link {
+  text-decoration: none;
+  background: var(--highlight);
+}
+
+// 左側文章列表
+.explorer li {
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
