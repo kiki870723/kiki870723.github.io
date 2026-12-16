@@ -30,3 +30,5 @@ draft: false
 | 繳交 | PDF | 把成果輸出成 PDF 交給老師 |
 
 接下來幾篇文章會依序說明每個階段是怎麼做的，包括 [[posts/obsidian-writing|用 Obsidian 寫作與審查]]、[[posts/llm-wiki|我的 LLM wiki]]，以及 [[posts/quartz-github-pages|Quartz 與 GitHub Pages 發佈]]。最後在 [[posts/reflection|心得與反思]] 整理我的想法。
+
+延伸閱讀：實際動手的完整流程寫在 [[posts/first-blog-post|Blog 第一篇：從零開始把筆記放上 GitHub]]。

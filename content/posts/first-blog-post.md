@@ -34,3 +34,5 @@ draft: false
 | 6    | 連到 GitHub 的 repository<br>（第一次才需要） | `git remote add origin <網址>`                    |
 | 7    | 把打包好的 commit 上傳到 repository           | `git push -u origin main`（第一次）<br>`git push` |
 | 8    | 到 GitHub 網頁上檢查檔案                      | 打開 repository 頁面確認                          |
+
+相關文章：[[posts/first-class-notes|第一堂課心得]]、[[posts/class-notes-week1|第一堂課上課筆記]]、[[posts/llm-wiki|我的 LLM wiki]]、[[posts/quartz-github-pages|用 Quartz 與 GitHub Pages 發佈網站]]。

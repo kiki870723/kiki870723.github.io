@@ -31,3 +31,5 @@ Quartz 是一個靜態網站產生器，專門把 Obsidian 風格的 Markdown �
 ## 輸出 PDF 繳交
 
 網站完成後，我用瀏覽器的「列印 → 另存為 PDF」，或用 Obsidian 的「匯出為 PDF」產生繳交用的檔案。這份 PDF 的內容就是我部落格裡的文章。
+
+「建立 GitHub repo 並推送」這一步的 Git 指令細節，見 [[posts/first-blog-post|Blog 第一篇：Git 八步驟]]。

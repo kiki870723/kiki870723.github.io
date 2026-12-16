@@ -70,4 +70,4 @@ draft: false
 - 繳交時需不需要附上網站網址？
 - 繳交期限是什麼時候？
 
-相關文章：[[posts/first-class-notes|第一堂課心得]]、[[posts/llm-wiki|我的 LLM wiki]]。
+相關文章：[[posts/first-class-notes|第一堂課心得]]、[[posts/llm-wiki|我的 LLM wiki]]、[[posts/first-blog-post|Blog 第一篇：從零開始把筆記放上 GitHub]]。
