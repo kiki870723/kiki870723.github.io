@@ -1,6 +1,7 @@
 ---
 title: Blog 第一篇：從零開始把筆記放上 GitHub
 date: 2026-12-15
+order: 7
 tags:
   - 工具
   - 筆記
