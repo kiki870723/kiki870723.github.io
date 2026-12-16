@@ -1,5 +1,6 @@
 ---
 title: DeVops 學習部落格
+date: 2026-12-16
 ---
 
 這是我的課程學習部落格，用 Obsidian 寫作、LLM wiki 整理、Quartz 轉成網頁，並發佈在 GitHub Pages。
