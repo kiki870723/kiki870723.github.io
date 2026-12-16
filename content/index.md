@@ -13,6 +13,8 @@ title: DeVops 學習部落格
 5. [[posts/reflection|心得與反思]]
 6. [[posts/class-notes-week1|第一堂課上課筆記]]
 7. [[posts/first-blog-post|Blog 第一篇：從零開始把筆記放上 GitHub]]
+8. [[posts/saa-vs-ace|SAA 和 ACE 差在哪：我的讀後筆記]]
+9. [[posts/how-my-blog-works|我的學習部落格會怎麼運作]]
 
 ## 標籤
 
